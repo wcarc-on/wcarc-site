@@ -66,7 +66,7 @@ Mike (VA3TEC): His VHF/UHF roving trailer.
 - Annual General Meeting and Christmas party:  __Open item__
    - The AGM will take place at the RAC Headquarters on December 21st, at 7:00pm.
    - A discussion took place to action members on what item(s) to bring to the meeting:
-      - Sandwiches: Bert (VE2ZAZ)
+      - Bert (VE2ZAZ): Sandwiches
       - Lawrence (VA3IQ): Soft drinks and juices
       - Tom (VA3NFA): Chips and cookies
       - Randy (VA3AX): Timbits
